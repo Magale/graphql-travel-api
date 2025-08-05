@@ -119,4 +119,3 @@ This runs all unit tests under `__tests__/`.
 
 ---
 
-Feel free to reach out if you'd like to contribute or extend this project further.
