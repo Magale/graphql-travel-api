@@ -65,7 +65,7 @@ The backend integrates with the [Open-Meteo API](https://www.open-meteo.com/) fo
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-org/graphql-travel-api.git
+git clone https://github.com/magale/graphql-travel-api.git
 cd graphql-travel-api
 
 # Install dependencies
